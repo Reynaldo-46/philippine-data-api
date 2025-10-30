@@ -1,0 +1,87 @@
+[
+  {
+    "code": "01",
+    "name": "Ilocos Region",
+    "description": "Region I"
+  },
+  {
+    "code": "02", 
+    "name": "Cagayan Valley",
+    "description": "Region II"
+  },
+  {
+    "code": "03",
+    "name": "Central Luzon",
+    "description": "Region III"
+  },
+  {
+    "code": "4A",
+    "name": "CALABARZON",
+    "description": "Region IV-A"
+  },
+  {
+    "code": "4B",
+    "name": "MIMAROPA",
+    "description": "Region IV-B"
+  },
+  {
+    "code": "05",
+    "name": "Bicol Region",
+    "description": "Region V"
+  },
+  {
+    "code": "06",
+    "name": "Western Visayas",
+    "description": "Region VI"
+  },
+  {
+    "code": "07",
+    "name": "Central Visayas",
+    "description": "Region VII"
+  },
+  {
+    "code": "08",
+    "name": "Eastern Visayas",
+    "description": "Region VIII"
+  },
+  {
+    "code": "09",
+    "name": "Zamboanga Peninsula",
+    "description": "Region IX"
+  },
+  {
+    "code": "10",
+    "name": "Northern Mindanao",
+    "description": "Region X"
+  },
+  {
+    "code": "11",
+    "name": "Davao Region",
+    "description": "Region XI"
+  },
+  {
+    "code": "12",
+    "name": "SOCCSKSARGEN",
+    "description": "Region XII"
+  },
+  {
+    "code": "13",
+    "name": "Caraga",
+    "description": "Region XIII"
+  },
+  {
+    "code": "BARMM",
+    "name": "Bangsamoro Autonomous Region in Muslim Mindanao",
+    "description": "BARMM"
+  },
+  {
+    "code": "CAR",
+    "name": "Cordillera Administrative Region",
+    "description": "CAR"
+  },
+  {
+    "code": "NCR",
+    "name": "National Capital Region",
+    "description": "Metro Manila"
+  }
+]

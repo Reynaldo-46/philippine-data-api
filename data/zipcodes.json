@@ -1,0 +1,32 @@
+[
+  {
+    "code": "2906",
+    "city": "Laoag City",
+    "province": "Ilocos Norte",
+    "region": "Ilocos Region"
+  },
+  {
+    "code": "2700",
+    "city": "Vigan City", 
+    "province": "Ilocos Sur",
+    "region": "Ilocos Region"
+  },
+  {
+    "code": "3100",
+    "city": "Cabanatuan City",
+    "province": "Nueva Ecija",
+    "region": "Central Luzon"
+  },
+  {
+    "code": "4027",
+    "city": "Calamba City",
+    "province": "Laguna",
+    "region": "CALABARZON"
+  },
+  {
+    "code": "4000",
+    "city": "San Pablo City",
+    "province": "Laguna", 
+    "region": "CALABARZON"
+  }
+]

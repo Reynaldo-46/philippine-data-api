@@ -1,0 +1,152 @@
+[
+  {
+    "code": "0128",
+    "name": "Ilocos Norte",
+    "region_code": "01",
+    "region_name": "Ilocos Region"
+  },
+  {
+    "code": "0129",
+    "name": "Ilocos Sur", 
+    "region_code": "01",
+    "region_name": "Ilocos Region"
+  },
+  {
+    "code": "0133",
+    "name": "La Union",
+    "region_code": "01",
+    "region_name": "Ilocos Region"
+  },
+  {
+    "code": "0155",
+    "name": "Pangasinan",
+    "region_code": "01",
+    "region_name": "Ilocos Region"
+  },
+  {
+    "code": "0209",
+    "name": "Batanes",
+    "region_code": "02", 
+    "region_name": "Cagayan Valley"
+  },
+  {
+    "code": "0215",
+    "name": "Cagayan",
+    "region_code": "02",
+    "region_name": "Cagayan Valley"
+  },
+  {
+    "code": "0231",
+    "name": "Isabela",
+    "region_code": "02",
+    "region_name": "Cagayan Valley"
+  },
+  {
+    "code": "0250",
+    "name": "Nueva Vizcaya",
+    "region_code": "02",
+    "region_name": "Cagayan Valley"
+  },
+  {
+    "code": "0257",
+    "name": "Quirino",
+    "region_code": "02",
+    "region_name": "Cagayan Valley"
+  },
+  {
+    "code": "0308",
+    "name": "Bataan",
+    "region_code": "03",
+    "region_name": "Central Luzon"
+  },
+  {
+    "code": "0314",
+    "name": "Bulacan",
+    "region_code": "03",
+    "region_name": "Central Luzon"
+  },
+  {
+    "code": "0349",
+    "name": "Nueva Ecija",
+    "region_code": "03",
+    "region_name": "Central Luzon"
+  },
+  {
+    "code": "0354",
+    "name": "Pampanga",
+    "region_code": "03",
+    "region_name": "Central Luzon"
+  },
+  {
+    "code": "0369",
+    "name": "Tarlac",
+    "region_code": "03",
+    "region_name": "Central Luzon"
+  },
+  {
+    "code": "0371",
+    "name": "Zambales",
+    "region_code": "03",
+    "region_name": "Central Luzon"
+  },
+  {
+    "code": "0410",
+    "name": "Batangas",
+    "region_code": "4A",
+    "region_name": "CALABARZON"
+  },
+  {
+    "code": "0421",
+    "name": "Cavite",
+    "region_code": "4A",
+    "region_name": "CALABARZON"
+  },
+  {
+    "code": "0434",
+    "name": "Laguna",
+    "region_code": "4A",
+    "region_name": "CALABARZON"
+  },
+  {
+    "code": "0458",
+    "name": "Quezon",
+    "region_code": "4A",
+    "region_name": "CALABARZON"
+  },
+  {
+    "code": "0471",
+    "name": "Rizal",
+    "region_code": "4A",
+    "region_name": "CALABARZON"
+  },
+  {
+    "code": "1748",
+    "name": "Marinduque",
+    "region_code": "4B",
+    "region_name": "MIMAROPA"
+  },
+  {
+    "code": "1751",
+    "name": "Occidental Mindoro",
+    "region_code": "4B",
+    "region_name": "MIMAROPA"
+  },
+  {
+    "code": "1752",
+    "name": "Oriental Mindoro",
+    "region_code": "4B",
+    "region_name": "MIMAROPA"
+  },
+  {
+    "code": "1753",
+    "name": "Palawan",
+    "region_code": "4B",
+    "region_name": "MIMAROPA"
+  },
+  {
+    "code": "1759",
+    "name": "Romblon",
+    "region_code": "4B",
+    "region_name": "MIMAROPA"
+  }
+]

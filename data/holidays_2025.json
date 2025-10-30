@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2025-01-01",
+    "name": "New Year's Day",
+    "type": "regular",
+    "description": "National holiday celebrating the start of the new year"
+  },
+  {
+    "date": "2025-02-25",
+    "name": "EDSA People Power Revolution Anniversary",
+    "type": "special",
+    "description": "Commemorating the peaceful revolution of 1986"
+  },
+  {
+    "date": "2025-04-09",
+    "name": "Araw ng Kagitingan",
+    "type": "regular", 
+    "description": "Day of Valor - commemorating the fall of Bataan"
+  },
+  {
+    "date": "2025-04-17",
+    "name": "Maundy Thursday",
+    "type": "regular",
+    "description": "Holy Thursday before Easter"
+  },
+  {
+    "date": "2025-04-18",
+    "name": "Good Friday",
+    "type": "regular",
+    "description": "Friday before Easter Sunday"
+  },
+  {
+    "date": "2025-05-01",
+    "name": "Labor Day",
+    "type": "regular",
+    "description": "International Workers' Day"
+  },
+  {
+    "date": "2025-06-12",
+    "name": "Independence Day",
+    "type": "regular",
+    "description": "Philippine Independence Day"
+  },
+  {
+    "date": "2025-08-21",
+    "name": "Ninoy Aquino Day",
+    "type": "special",
+    "description": "Commemorating the death of Benigno Aquino Jr."
+  },
+  {
+    "date": "2025-08-25",
+    "name": "National Heroes Day",
+    "type": "regular",
+    "description": "Honoring Filipino heroes"
+  },
+  {
+    "date": "2025-11-01",
+    "name": "All Saints' Day",
+    "type": "special",
+    "description": "Christian holiday honoring all saints"
+  },
+  {
+    "date": "2025-11-30",
+    "name": "Bonifacio Day",
+    "type": "regular",
+    "description": "Commemorating Andres Bonifacio"
+  },
+  {
+    "date": "2025-12-25",
+    "name": "Christmas Day",
+    "type": "regular",
+    "description": "Christian holiday celebrating the birth of Jesus Christ"
+  },
+  {
+    "date": "2025-12-30",
+    "name": "Rizal Day",
+    "type": "regular",
+    "description": "Commemorating Dr. Jose Rizal"
+  }
+]

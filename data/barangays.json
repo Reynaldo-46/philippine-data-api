@@ -1,0 +1,50 @@
+[
+  {
+    "code": "01280101001",
+    "name": "Baay",
+    "city_code": "012801",
+    "city_name": "Batac City"
+  },
+  {
+    "code": "01280101002", 
+    "name": "Bil-loca",
+    "city_code": "012801",
+    "city_name": "Batac City"
+  },
+  {
+    "code": "01280101003",
+    "name": "Binacag",
+    "city_code": "012801",
+    "city_name": "Batac City"
+  },
+  {
+    "code": "01280201001",
+    "name": "Balatong",
+    "city_code": "012802",
+    "city_name": "Laoag City"
+  },
+  {
+    "code": "01280201002",
+    "name": "Brgy. 1 San Lorenzo",
+    "city_code": "012802",
+    "city_name": "Laoag City"
+  },
+  {
+    "code": "04340101001",
+    "name": "Bagong Kalsada",
+    "city_code": "043401", 
+    "city_name": "Calamba City"
+  },
+  {
+    "code": "04340101002",
+    "name": "Banlic",
+    "city_code": "043401",
+    "city_name": "Calamba City"
+  },
+  {
+    "code": "04340101003",
+    "name": "Barandal",
+    "city_code": "043401",
+    "city_name": "Calamba City"
+  }
+]
